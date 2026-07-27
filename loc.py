@@ -3,7 +3,7 @@
 import os
 
 # Allowed file extensions in a React project
-ALLOWED_EXTENSIONS = {'.js', '.jsx', '.html', '.css'}
+ALLOWED_EXTENSIONS = {'.js', '.jsx', '.html', '.css', '.py'}
 
 # Folder names to exclude
 EXCLUDED_DIRS = {'node_modules', '.git', '.vscode', '.idea', 'public'}
@@ -31,6 +31,6 @@ def count_total_lines(root_dir):
     return total_lines
 
 if __name__ == "__main__":
-    directory = "/home/localadmin/Documents/iaf-dms-ui/src" 
+    directory = "/home/localadmin/Documents/AI Agentic Backend/mcp-server-fastapi-service" 
     total = count_total_lines(directory)
     print(f"Total lines of code in '{directory}' (only JS/React files): {total}")
