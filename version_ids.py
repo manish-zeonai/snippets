@@ -22,10 +22,10 @@ import mysql.connector
 
 DB_CONFIG = {
     "host": "",
-    "port": 3306,
-    "user": "default",
+    "port": ,
+    "user": "",
     "password": "",
-    "database": "iaf_dms",
+    "database": "",
 }
 
 XLSX_FILE = "merged_null_version_id.xlsx"
