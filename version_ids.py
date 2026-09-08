@@ -24,7 +24,7 @@ DB_CONFIG = {
     "host": "10.3.208.3",
     "port": 3306,
     "user": "default",
-    "password": "dyzrj0rLVqfhJLe6xGATzwdtg0KL7v9c",
+    "password": "",
     "database": "iaf_dms",
 }
 
