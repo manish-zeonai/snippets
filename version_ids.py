@@ -21,7 +21,7 @@ import mysql.connector
 # ========================
 
 DB_CONFIG = {
-    "host": "10.3.208.3",
+    "host": "",
     "port": 3306,
     "user": "default",
     "password": "",
