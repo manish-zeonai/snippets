@@ -1,6 +1,6 @@
 import base64, json
 
-token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2MDA0NDUyMi1hMzQwLTRkNDUtOThjMS1lOWVhOWU3NTE0M2EiLCJPcmdJRCI6MTAsInVzZXJUeXBlIjoic3VwZXJfYWRtaW4iLCJpYXQiOjE3ODUxNDc4NzcsImV4cCI6MTc4NTE5MTA3N30.yYMk5Q4Ft_h8EwGRN76J7SbiUOthSAKPITbZIpuG108"
+token = ""
 
 def decode_jwt_part(part):
     padded = part + "=" * (-len(part) % 4)  # fix padding
